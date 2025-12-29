@@ -2,11 +2,14 @@
 __pycache__/
 *.pyc
 .streamlit/
+
+# Earth Engine local auth (do not commit credentials)
 .earthengine/
 earthengine*
-.env
-*.json
 *credentials*
 *token*
+*.json
+
+.env
 .DS_Store
 Thumbs.db
