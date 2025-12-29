@@ -1,0 +1,7 @@
+streamlit
+streamlit-folium
+folium
+geemap
+earthengine-api
+pandas
+numpy

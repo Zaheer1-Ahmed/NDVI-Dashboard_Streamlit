@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.streamlit/
+.earthengine/
+earthengine*
+.env
+*.json
+*credentials*
+*token*
+.DS_Store
+Thumbs.db
